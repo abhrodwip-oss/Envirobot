@@ -2,8 +2,8 @@
 #include <WebServer.h>  // simpler synchronous web server
 
 // ---- WiFi credentials ----
-const char* ssid = "Galaxy A14 AB";
-const char* password = "Capricorn@9";
+const char* ssid = "Hotspot Username";
+const char* password = "Hotspot Password";
 
 // ---- Create web server on port 80 ----
 WebServer server(80);
